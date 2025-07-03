@@ -1,0 +1,10 @@
+in ru:
+ detect_domain.timer          detect_domain.service
+using /etc/v2ray-agent/
+detect_domain.py
+
+the ru server directly connect to the database , pull all domain name 
+update status to BLOCKED_CONFIRMATION_PENDING in domain_running table.
+
+ps.
+detect_ip seems not setup.

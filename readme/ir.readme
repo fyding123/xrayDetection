@@ -1,0 +1,6 @@
+in ir:
+ detect_domain_ir.timer          detect_domain_ir.service
+using /etc/v2ray-agent/
+detect_domain_ir.py -- read the domain name from the ir serverlist.
+
+ir's serverlist was push by ru server
